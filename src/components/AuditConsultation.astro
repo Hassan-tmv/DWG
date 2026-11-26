@@ -1,0 +1,121 @@
+<!-- SECTION 14: Audit & Consultation (Business & Authors) -->
+<section id="audit-consultation" class="py-20 lg:py-28 bg-white">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="max-w-5xl mx-auto rounded-3xl bg-wizard-midnight border border-slate-200 p-7 sm:p-12 shadow-card">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                <div class="lg:col-span-5">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-wizard-sapphire block mb-3">
+                        14 • Free Audit &amp; Consultation
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl font-heading font-extrabold leading-tight mb-4 text-wizard-obsidian">
+                        Claim Your <span class="text-wizard-sapphire">Custom Roadmap</span>
+                    </h2>
+                    <p class="text-slate-700 text-sm sm:text-base leading-relaxed mb-6">
+                        Whether you want a <strong>Digital Marketing &amp; Funnel Audit</strong> for your US business or a <strong>Publishing &amp; Launch Consultation</strong> for your book, share a few details below.
+                    </p>
+                    <ul class="space-y-3 text-sm text-slate-700 font-medium">
+                        <li class="flex items-center gap-2.5">
+                            <i class="fas fa-check text-wizard-sapphire"></i>
+                            <span>Actionable growth or manuscript feedback</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fas fa-check text-wizard-sapphire"></i>
+                            <span>Clear scope, timeline &amp; next steps</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fas fa-check text-wizard-sapphire"></i>
+                            <span>No high-pressure sales scripts</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-7">
+                    <form id="audit-form" class="space-y-4" novalidate>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="full-name" class="block text-xs font-bold uppercase tracking-wider text-wizard-obsidian mb-2">
+                                    Full Name *
+                                </label>
+                                <input
+                                    id="full-name"
+                                    name="fullName"
+                                    type="text"
+                                    required
+                                    placeholder="Jordan Taylor"
+                                    class="w-full px-4 py-3.5 rounded-xl bg-white border border-slate-300 text-wizard-obsidian placeholder-slate-400 focus:outline-none focus:border-wizard-sapphire"
+                                />
+                            </div>
+                            <div>
+                                <label for="email-address" class="block text-xs font-bold uppercase tracking-wider text-wizard-obsidian mb-2">
+                                    Work or Author Email *
+                                </label>
+                                <input
+                                    id="email-address"
+                                    name="email"
+                                    type="email"
+                                    required
+                                    placeholder="jordan@company.com"
+                                    class="w-full px-4 py-3.5 rounded-xl bg-white border border-slate-300 text-wizard-obsidian placeholder-slate-400 focus:outline-none focus:border-wizard-sapphire"
+                                />
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="track-select" class="block text-xs font-bold uppercase tracking-wider text-wizard-obsidian mb-2">
+                                    I Am Looking For *
+                                </label>
+                                <select
+                                    id="track-select"
+                                    name="track"
+                                    class="w-full px-4 py-3.5 rounded-xl bg-white border border-slate-300 text-wizard-obsidian focus:outline-none focus:border-wizard-sapphire"
+                                >
+                                    <option value="Digital Marketing Audit">Business: Digital Marketing Audit</option>
+                                    <option value="Book Publishing Consultation">Author: Book Publishing Consultation</option>
+                                    <option value="Book + Marketing Growth">Both: Book Publishing &amp; Marketing</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="website-or-title" class="block text-xs font-bold uppercase tracking-wider text-wizard-obsidian mb-2">
+                                    Website URL or Book Working Title
+                                </label>
+                                <input
+                                    id="website-or-title"
+                                    name="projectRef"
+                                    type="text"
+                                    placeholder="https://yourbrand.com or Book Idea"
+                                    class="w-full px-4 py-3.5 rounded-xl bg-white border border-slate-300 text-wizard-obsidian placeholder-slate-400 focus:outline-none focus:border-wizard-sapphire"
+                                />
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="goals-textarea" class="block text-xs font-bold uppercase tracking-wider text-wizard-obsidian mb-2">
+                                Goals &amp; Timeline *
+                            </label>
+                            <textarea
+                                id="goals-textarea"
+                                name="goals"
+                                rows="3"
+                                required
+                                placeholder="Share your target US market, lead/revenue goals, or manuscript stage and target launch window..."
+                                class="w-full px-4 py-3.5 rounded-xl bg-white border border-slate-300 text-wizard-obsidian placeholder-slate-400 focus:outline-none focus:border-wizard-sapphire"
+                            ></textarea>
+                        </div>
+
+                        <!-- Inline Status / Notification Box (No alert() used) -->
+                        <div id="form-feedback" class="hidden p-4 rounded-xl text-sm font-medium border"></div>
+
+                        <button
+                            type="submit"
+                            class="w-full py-4 px-6 rounded-xl bg-wizard-sapphire hover:bg-wizard-electric text-white font-bold text-base shadow-glow transition-all inline-flex items-center justify-center gap-2"
+                        >
+                            <span>Submit Audit &amp; Consultation Request</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

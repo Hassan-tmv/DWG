@@ -1,0 +1,69 @@
+<!-- Top Navigation Bar -->
+<header id="site-header" class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-lg border-b border-slate-200 transition-all duration-300">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="flex justify-between items-center h-20 lg:h-24">
+            <!-- Brand Logo -->
+            <a href="#hero-slider" class="flex items-center group shrink-0" aria-label="Digital Wizard Group home">
+                <picture>
+                    <source srcset="/logo.webp" type="image/webp" />
+                    <img
+                        src="/logo.png"
+                        alt="Digital Wizard Group"
+                        width="1200"
+                        height="288"
+                        class="h-10 sm:h-12 lg:h-14 w-auto group-hover:opacity-90 transition-opacity"
+                    />
+                </picture>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden xl:flex items-center space-x-7 text-sm font-semibold">
+                <a href="#dm-spotlight" class="text-wizard-obsidian hover:text-wizard-sapphire transition-colors">Marketing</a>
+                <a href="#bp-spotlight" class="text-wizard-obsidian hover:text-wizard-sapphire transition-colors">Publishing</a>
+                <a href="#dm-services" class="text-wizard-obsidian hover:text-wizard-sapphire transition-colors">Services</a>
+                <a href="#case-studies" class="text-wizard-obsidian hover:text-wizard-sapphire transition-colors">Case Studies</a>
+                <a href="#testimonials" class="text-wizard-obsidian hover:text-wizard-sapphire transition-colors">Reviews</a>
+                <a href="#faqs" class="text-wizard-obsidian hover:text-wizard-sapphire transition-colors">FAQs</a>
+            </nav>
+
+            <!-- Primary CTA Button -->
+            <div class="hidden lg:flex items-center gap-4">
+                <a
+                    href="#audit-consultation"
+                    class="px-6 py-3 rounded-xl bg-wizard-sapphire hover:bg-wizard-electric text-white font-semibold text-sm shadow-glow transition-all inline-flex items-center gap-2"
+                >
+                    <span>Free Audit &amp; Consult</span>
+                    <i class="fas fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button
+                id="mobile-menu-btn"
+                type="button"
+                aria-label="Toggle Navigation Menu"
+                class="xl:hidden p-3 rounded-xl bg-slate-100 border border-slate-200 text-wizard-obsidian hover:border-wizard-sapphire transition-colors"
+            >
+                <i id="mobile-menu-icon" class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white border-b border-slate-200 px-4 py-6 space-y-4 shadow-lg">
+        <a href="#dm-spotlight" class="mobile-nav-link block py-2 text-wizard-obsidian hover:text-wizard-sapphire font-semibold">Digital Marketing</a>
+        <a href="#bp-spotlight" class="mobile-nav-link block py-2 text-wizard-obsidian hover:text-wizard-sapphire font-semibold">Book Publishing</a>
+        <a href="#dual-paths" class="mobile-nav-link block py-2 text-wizard-obsidian hover:text-wizard-sapphire font-semibold">Businesses &amp; Authors</a>
+        <a href="#dm-services" class="mobile-nav-link block py-2 text-wizard-obsidian hover:text-wizard-sapphire font-semibold">Marketing Services</a>
+        <a href="#bp-services" class="mobile-nav-link block py-2 text-wizard-obsidian hover:text-wizard-sapphire font-semibold">Publishing Services</a>
+        <a href="#case-studies" class="mobile-nav-link block py-2 text-wizard-obsidian hover:text-wizard-sapphire font-semibold">Portfolio &amp; Case Studies</a>
+        <a href="#faqs" class="mobile-nav-link block py-2 text-wizard-obsidian hover:text-wizard-sapphire font-semibold">FAQs</a>
+        <a
+            href="#audit-consultation"
+            class="mobile-nav-link mt-3 w-full py-3.5 px-5 rounded-xl bg-wizard-sapphire text-white font-bold text-center flex items-center justify-center gap-2"
+        >
+            <span>Request Free Audit</span>
+            <i class="fas fa-sparkles text-xs"></i>
+        </a>
+    </div>
+</header>

@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+/*
+ * Digital Wizard Group theme — colors taken from the logo:
+ *   Logo navy  #021232  (all dark shades)
+ *   Logo blue  #1B4DD3  (the spark — all accents)
+ * The slate / blue / black scales are re-tinted so every dark or blue
+ * utility in the markup automatically follows the brand palette.
+ */
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+  --font-heading: "Outfit", sans-serif;
+
+  /* Brand tokens */
+  --color-wizard-obsidian: #021232;
+  --color-wizard-midnight: #f5f7fc;
+  --color-wizard-surface: #ffffff;
+  --color-wizard-sapphire: #1b4dd3;
+  --color-wizard-electric: #2a5fe6;
+  --color-wizard-sky: #5c86f2;
+  --color-wizard-ice: #edf2fd;
+  --color-wizard-pure: #ffffff;
+  --color-wizard-slate: #4a5673;
+
+  /* Dark shades -> logo navy */
+  --color-black: #010a1f;
+  --color-slate-50: #f5f7fc;
+  --color-slate-100: #eceff7;
+  --color-slate-200: #dde2ee;
+  --color-slate-300: #c3cadc;
+  --color-slate-400: #8f9ab4;
+  --color-slate-500: #66728f;
+  --color-slate-600: #4a5673;
+  --color-slate-700: #333f5c;
+  --color-slate-800: #142243;
+  --color-slate-900: #0a1938;
+  --color-slate-950: #021232;
+
+  /* Blues -> logo blue */
+  --color-blue-50: #edf2fd;
+  --color-blue-100: #dbe5fb;
+  --color-blue-200: #bccdf7;
+  --color-blue-300: #93aef2;
+  --color-blue-400: #5c86f2;
+  --color-blue-500: #3468e8;
+  --color-blue-600: #1b4dd3;
+  --color-blue-700: #163fae;
+  --color-blue-800: #13358c;
+  --color-blue-900: #102c6e;
+
+  --shadow-glow: 0 10px 28px rgba(27, 77, 211, 0.24);
+  --shadow-card: 0 12px 30px rgba(2, 18, 50, 0.08);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #ffffff;
+  color: var(--color-wizard-obsidian);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Logo-blue to logo-navy gradient text */
+.wizard-gradient-text {
+  background: linear-gradient(95deg, #1b4dd3 10%, #2a5fe6 58%, #021232 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.wizard-card {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.wizard-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(27, 77, 211, 0.45);
+  box-shadow: 0 18px 36px rgba(2, 18, 50, 0.12);
+}
+
+.hero-slide {
+  transition: opacity 0.8s ease-in-out, transform 1s ease-out;
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.38s ease, opacity 0.35s ease;
+  opacity: 0;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 420px;
+  opacity: 1;
+}
+
+.faq-item.active .faq-chevron {
+  transform: rotate(180deg);
+}
+
+.faq-chevron {
+  transition: transform 0.3s ease;
+}
