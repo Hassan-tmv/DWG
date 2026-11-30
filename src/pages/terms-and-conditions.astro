@@ -1,0 +1,17 @@
+---
+import Layout from '../layouts/Layout.astro';
+import LegalDocument from '../components/LegalDocument.astro';
+import doc from '../data/terms.json';
+---
+
+<Layout
+  title="Master Terms & Conditions | Digital Wizard Group"
+  description="The Master Terms and Conditions that govern every service provided by Digital Wizard Group Inc., from book publishing to digital marketing."
+>
+  <LegalDocument
+    doc={doc as any}
+    eyebrow="Legal"
+    heading="Master Terms & Conditions"
+    otherLink={{ href: '/privacy-policy', label: 'Privacy Policy' }}
+  />
+</Layout>

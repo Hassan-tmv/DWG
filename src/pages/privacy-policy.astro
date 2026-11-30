@@ -1,0 +1,17 @@
+---
+import Layout from '../layouts/Layout.astro';
+import LegalDocument from '../components/LegalDocument.astro';
+import doc from '../data/privacy.json';
+---
+
+<Layout
+  title="Privacy Policy | Digital Wizard Group"
+  description="How Digital Wizard Group Inc. collects, uses, shares, and safeguards personal information, and the privacy choices available to you."
+>
+  <LegalDocument
+    doc={doc as any}
+    eyebrow="Legal"
+    heading="Privacy Policy"
+    otherLink={{ href: '/terms-and-conditions', label: 'Master Terms & Conditions' }}
+  />
+</Layout>

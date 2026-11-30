@@ -1,0 +1,665 @@
+{
+  "title": "MASTER TERMS AND CONDITIONS",
+  "company": "Digital Wizard Group Inc.",
+  "blocks": [
+    {
+      "type": "p",
+      "html": "Please review these terms and conditions (this \"Agreement\") carefully before working with Digital Wizard Group Inc. This Agreement is a binding contract between you and Digital Wizard Group Inc. (the \"Company,\" \"we,\" \"us,\" or \"our\") and applies to every service we offer, including book publishing services (ghostwriting, editing, proofreading, formatting, eBook design, cover design, illustration, ISBN and barcode assignment, copyright registration filing, publishing account setup, distribution setup, publishing, and printing), writing and content writing services, website design and development, e-commerce stores, mobile app and software development (including artificial intelligence, augmented and virtual reality, game, wearable, and blockchain projects), logo design and branding, video animation, website hosting, domain registration, website maintenance and support, search engine optimization (SEO), digital marketing (including pay-per-click advertising, email marketing, and social media marketing), LLC formation coordination, and related services (the \"Services\"). You (\"Client,\" \"Author,\" or \"you\") accept and agree to be bound by this entire Agreement when you pay a deposit or any other amount, sign or accept an Order, click to accept, use our website, or otherwise engage the Company. If you do not agree, please do not use our Services."
+    },
+    {
+      "type": "h2",
+      "text": "1. Key Terms",
+      "id": "1-key-terms"
+    },
+    {
+      "type": "p",
+      "html": "\"Content\" refers to any manuscript, outline, notes, interviews, text, artwork, cover design, illustration, images, photographs, logos, graphics, audio, video, metadata, product information, code, or other material that Client submits, or that the Company creates, writes, edits, formats, designs, develops, or delivers, in connection with the Services."
+    },
+    {
+      "type": "p",
+      "html": "\"Deliverables\" refers to the final book, manuscript, eBook, cover, website, app, design, logo, video, content, or other product(s) described in the applicable order form, invoice, proposal, quotation, or statement of work (each, an \"Order\")."
+    },
+    {
+      "type": "p",
+      "html": "\"Client Materials\" refers to any material Client supplies, including manuscripts, interviews, notes, drafts, photographs, quotations, third-party excerpts, text, images, logos, brand guidelines, product information, documents, account access, and instructions."
+    },
+    {
+      "type": "p",
+      "html": "\"Third-Party Services\" refers to the domain registrars, hosting providers, website platforms (such as WordPress, Shopify, and Wix), themes, plugins, payment gateways, search engines, advertising platforms, and other outside services used with the Services or the Deliverables."
+    },
+    {
+      "type": "p",
+      "html": "\"Distribution Partners\" refers to the third-party retailers, printers, distributors, aggregators, and publishing platforms through which a book may be offered, such as Amazon, KDP, IngramSpark, Barnes &amp; Noble, Apple Books, Audible, and similar services."
+    },
+    {
+      "type": "h2",
+      "text": "2. Our Services",
+      "id": "2-our-services"
+    },
+    {
+      "type": "p",
+      "html": "The Services the Company provides are those described in the applicable Order. The Order alone determines the scope of each engagement, including word count, page count, number of pages, features, integrations, platform, number of revision rounds, deliverable formats, and delivery milestones. Anything not expressly listed in the Order, whether a service, feature, page, or material, is excluded and can be added only by a written change order with an additional fee paid in advance."
+    },
+    {
+      "type": "p",
+      "html": "Where Client and the Company have signed a separate service agreement, that agreement prevails over this Agreement on any point where they conflict, and this Agreement governs everything the service agreement does not cover. In any other case, this Agreement prevails over a conflicting Order unless the Order expressly states that it overrides a specific numbered Section of this Agreement and is signed by an authorized representative of the Company. Marketing materials, website copy, and sales conversations do not change this Agreement. Any change to the scope, price, or terms of an Order must be confirmed in writing by the Company, which may be by email."
+    },
+    {
+      "type": "p",
+      "html": "The Company may, in its sole discretion and without notice to Client, use artificial intelligence tools, research assistants, subcontractors, freelancers, affiliated entities, or additional writers, editors, designers, illustrators, developers, or marketing specialists at any stage of the Services. All work product remains subject to this Agreement regardless of the tools or personnel used. The Company does not warrant that any particular individual will perform any specific portion of the Services, and substitution of personnel is not a breach of this Agreement."
+    },
+    {
+      "type": "p",
+      "html": "The Company does not provide legal, tax, accounting, medical, financial, or fact-checking services, and nothing delivered under this Agreement is professional advice of any kind. LLC formation services are governed by Section 8.15. The Company also operates other brands that have their own terms and conditions. Services ordered through one of those brands are governed by that brand's terms, and this Agreement governs Services ordered through the Company directly or through the Company's website."
+    },
+    {
+      "type": "h2",
+      "text": "3. Fees, Payment, and Refunds",
+      "id": "3-fees-payment-and-refunds"
+    },
+    {
+      "type": "h3",
+      "text": "3.1 Payment Terms",
+      "id": "3-1-payment-terms"
+    },
+    {
+      "type": "p",
+      "html": "Fees are due as set forth in the Order, which may provide for payment in full in advance, a deposit followed by a balance payment, or installment payments. Work will not begin, and no website will be launched, transferred, or handed over and no Deliverable released, published, or uploaded to any Distribution Partner, until the applicable payment has been received as required by the Order and has cleared. Time is of the essence with respect to Client's payment obligations. Late payments accrue simple interest, beginning on the day after the payment due date, at one and one-half percent (1.5%) per month (18% annually), or the maximum rate permitted by applicable law, whichever is lower, together with reasonable costs of collection, excluding attorneys' fees except as stated in Section 3.5. Interest is not compounded, and in no event will the Company charge or collect interest in excess of the maximum amount permitted by law; any excess will be credited against the amount owed or refunded to Client."
+    },
+    {
+      "type": "p",
+      "html": "All fees are exclusive of taxes, bank charges, currency conversion costs, and third-party fees, all of which are Client's responsibility. Subject to Sections 3.2 and 3.4, deposits and installments are earned by the Company upon receipt and are not held in trust or escrow."
+    },
+    {
+      "type": "h3",
+      "text": "3.2 Refund Policy",
+      "id": "3-2-refund-policy"
+    },
+    {
+      "type": "p",
+      "html": "If Client is dissatisfied with any service, including writing, editing, design, illustration, publishing, logo, website, app, and video animation services, Client may request a refund within five (5) days after the initial design, first draft, sample, sample chapter, or demo (the \"initial deliverable\") is delivered. If no refund request is received within that period, Client is considered satisfied with the initial deliverable. Once Client approves the initial deliverable, a sample, the design, or the demo link, no refund is available, even if the refund window has not ended. Refund eligibility is determined by the schedule below, measured from the delivery of the initial deliverable:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "<span class=\"legal-marker\">(a)</span> Before the initial deliverable is delivered: full refund, less a ten percent (10%) service and processing fee.",
+        "<span class=\"legal-marker\">(b)</span> Within forty-eight (48) hours after the initial deliverable is delivered: refund of sixty-six percent (66%), less the ten percent (10%) service and processing fee.",
+        "<span class=\"legal-marker\">(c)</span> More than forty-eight (48) hours and up to one hundred twenty (120) hours after the initial deliverable is delivered: refund of thirty-three percent (33%), less the ten percent (10%) service and processing fee.",
+        "<span class=\"legal-marker\">(d)</span> More than one hundred twenty (120) hours after the initial deliverable is delivered: no refund."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Notwithstanding this schedule, Client will receive a full refund of the affected amount if Client is charged twice because of a processing error, or if the Company fails to meet the special requirements stated in the Order or fails to deliver the initial deliverable as provided in Section 5. Special and combo packages follow the same refund schedule as single packages. If an Order includes more than one service, any service the Company has not started is refunded in full, less the ten percent (10%) service and processing fee; services already started follow the schedule above. If approved, refunds of purchases above five thousand dollars ($5,000) are paid in equal monthly installments over no more than three (3) months, with the first installment issued within thirty (30) business days of approval. Monthly plans are covered by Section 3.4."
+    },
+    {
+      "type": "p",
+      "html": "All refund requests must be submitted in writing by email to <a href=\"mailto:info@digitalwizardgroup.com\">info@digitalwizardgroup.com</a> or to Client's assigned project manager within the applicable window and must state the specific grounds. A request sent to the project manager is treated as received on the date the project manager receives it. Requests submitted after the window, or made verbally, are void. Before approving a refund, the Company may first try to resolve Client's concern through its revision policy. Except as stated above for purchases above five thousand dollars ($5,000), approved refunds are issued to the original payment method within thirty (30) business days and are the Company's sole and exclusive liability, and Client's sole and exclusive remedy, in connection with any dissatisfaction with the Services. After a refund, all rights in the drafts, designs, and other Company Work Product remain with the Company, and Client may not use or display any version of them."
+    },
+    {
+      "type": "h3",
+      "text": "3.3 Non-Refundable Conditions",
+      "id": "3-3-non-refundable-conditions"
+    },
+    {
+      "type": "p",
+      "html": "Except for the full refunds described in Section 3.2 (duplicate charges and the Company's failure to deliver), no refund of any kind will be issued, and all amounts paid are forfeited, in any of the following circumstances: Client changes its mind or its circumstances change; Client finds lower prices elsewhere; Client fails to contact or respond to the Company or its assigned representative by email or phone for more than fourteen (14) consecutive days after the Company has sent a written reminder by email; Client places the project on hold; Client approves a sample, sample chapter, draft, manuscript, layout, illustration, design, demo link, or test or development URL; Client violates this Agreement; Client engages another publisher, writer, editor, designer, developer, or agency for the same project during the engagement; Client demands a change to the overall design or concept; the refund window has expired; final files have been delivered; the item was provided free of charge or as a bonus; a book has been submitted to any Distribution Partner or publishing platform; or the website has been sent for deployment. In addition, any amount paid to third-party vendors or government bodies on Client's behalf is non-refundable in all cases and is deducted from any refund, including printing, author and proof copies, shipping, ISBN and barcode fees, copyright and other government filing fees, state filing fees and registered agent fees for LLC formation, third-party API, SDK, and artificial intelligence usage fees, blockchain network (gas) fees, publishing platform and distribution fees, domain registration and renewal fees, app store developer account fees, hosting and security services, premium themes, plugins, and software licenses, stock images, fonts, and music, advertising spend, and other outside vendor costs. No refund, credit, or other compensation is owed for downtime, outages, slow performance, data loss, security incidents, price changes, policy changes, account suspensions, title removals, or other issues caused by Distribution Partners, hosting providers, domain registrars, or other Third-Party Services, or by any other event outside the Company's reasonable control."
+    },
+    {
+      "type": "h3",
+      "text": "3.4 Monthly Plans",
+      "id": "3-4-monthly-plans"
+    },
+    {
+      "type": "p",
+      "html": "Hosting, website maintenance, SEO, digital marketing, and other services sold as monthly plans are billed in advance at the start of each billing period and renew automatically each month, at the price stated in the Order, until cancelled. By purchasing a monthly plan, Client authorizes the Company to charge Client's payment method on file for each renewal. After purchase, the Company will email Client a confirmation of the plan price, billing frequency, and how to cancel. The Company will notify Client by email at least seven (7) days before any change to the monthly price, and Client may cancel before the change takes effect. Any additional charge outside an Order or monthly plan, such as additional development hours, extra features, or third-party costs, will be charged to Client's payment method on file only after Client approves the amount in writing, which may be by email. Client may cancel a monthly plan at any time by written notice to <a href=\"mailto:info@digitalwizardgroup.com\">info@digitalwizardgroup.com</a> or to Client's assigned project manager. Cancellation takes effect at the end of the current billing period, and Client will not be charged again after that. If Client is not satisfied with SEO, digital marketing, or website maintenance services and cancels, the Company will refund the unused portion of the current month's fee for that service, prorated from the date the Company receives the cancellation notice. Otherwise, fees already billed are non-refundable, and no refunds or credits are given for partial months of hosting, Third-Party Services, or integrated tools, or for advertising spend or other third-party costs already paid. If a monthly plan payment fails and is not resolved within fifteen (15) days, the Company may suspend the plan, including hosting, as provided in Section 8.5."
+    },
+    {
+      "type": "h3",
+      "text": "3.5 Chargebacks",
+      "id": "3-5-chargebacks"
+    },
+    {
+      "type": "p",
+      "html": "Client agrees to raise any billing concern directly with the Company in writing by email to <a href=\"mailto:info@digitalwizardgroup.com\">info@digitalwizardgroup.com</a> or to Client's assigned project manager and to allow the Company fifteen (15) days to respond before contacting Client's bank, card issuer, or payment platform. Initiating a credit card chargeback, payment reversal, or payment platform dispute instead of following the procedures in this Agreement constitutes a material breach. If a chargeback or payment dispute is resolved in the Company's favor, Client agrees to reimburse the Company for any disputed amount not returned to the Company, any chargeback fees charged by its payment processor, a seventy-five dollar ($75) administrative fee per occurrence, and reasonable attorneys' fees and collection costs incurred in disputing or recovering the amount, to the extent permitted by law. Upon receipt of a chargeback notice, the Company may immediately suspend all Services, including hosting, maintenance, and any monthly plan, and the rights in any Company Work Product that has not been paid for revert to the Company under Section 7.2. The Company may also withdraw from distribution, without liability, any title published through an account held or managed by the Company under Section 8.3. The Company will not access any account owned by Client for any purpose related to a payment dispute. Nothing in this Section limits any right Client has under applicable law to dispute a charge."
+    },
+    {
+      "type": "h3",
+      "text": "3.6 Additional Fees",
+      "id": "3-6-additional-fees"
+    },
+    {
+      "type": "p",
+      "html": "The following are billed at the Company's then-current hourly or per-change rates, payable in advance after Client approves the amount in writing, which may be by email: changes outside the agreed scope; revisions beyond the rounds stated in the Order; manuscripts exceeding the contracted word count or page length; additional pages, features, integrations, or content beyond the Order; expedited timelines; reinstatement of a project placed on hold for more than thirty (30) days; changes requested after a Deliverable has been sent to formatting, printing, or a Distribution Partner; and changes requested after the website has gone live, unless covered by a maintenance plan."
+    },
+    {
+      "type": "h2",
+      "text": "4. Client Responsibilities",
+      "id": "4-client-responsibilities"
+    },
+    {
+      "type": "p",
+      "html": "Client represents and warrants that all Client Materials are Client's original work or that Client holds all rights, licenses, releases, permissions, and clearances the Company needs to use them in the Deliverables. Client alone is responsible for identifying any Client Materials that require permission, attribution, or licensing fees, for disclosing them to the Company, and for paying those fees. The Company is not required to check the accuracy, originality, ownership, or legality of Client Materials and has no responsibility or liability for Client Materials included in the Deliverables at Client's direction."
+    },
+    {
+      "type": "p",
+      "html": "Client alone is responsible for the accuracy and legality of all content in Client's book, on Client's website, and in the other Deliverables, including product and service descriptions, prices, claims, testimonials, and every factual, biographical, historical, scriptural, legal, medical, financial, or technical statement, whether Client wrote it or the Company drafted it from information Client provided. Unless the Order expressly includes them, Client is also responsible for its own website's legal pages and compliance, including its privacy policy, terms, cookie consent, accessibility, and any rules that apply to Client's industry, and the Company does not provide legal advice about them."
+    },
+    {
+      "type": "p",
+      "html": "Client must provide the account access, logins, and materials the Company needs, and must respond to the Company's requests for information, approvals, and feedback within five (5) business days. If Client does not, all timelines are extended accordingly and Client's payment obligations still apply. If Client does not respond for fourteen (14) consecutive days after the Company has sent a written reminder by email, the Company may treat the project as placed on hold under Section 3.3 or close the file as complete, in either case without refund."
+    },
+    {
+      "type": "p",
+      "html": "Once Client approves a draft, sample, manuscript, layout, proof, design, mockup, logo, page, content, or milestone, that approval is final for that stage, and Client may not object to it later."
+    },
+    {
+      "type": "h2",
+      "text": "5. Timelines, Delivery, Launch, and Acceptance",
+      "id": "5-timelines-delivery-launch-and-acceptance"
+    },
+    {
+      "type": "p",
+      "html": "Every timeline, launch date, or turnaround estimate the Company gives, whether in an Order, marketing material, proposal, or correspondence, is a good-faith estimate and not a guarantee. Delays can result from project or manuscript complexity, Client's responsiveness, revision requests, Third-Party Services, or events outside the Company's control. A delay in delivery, by itself, does not entitle Client to any refund, discount, credit, or damages, is not a material breach, and does not give Client grounds to terminate for cause. Client may request a full refund under Section 3.2 only if the Company fails to deliver the initial deliverable within thirty (30) days after receiving the Order and all required information, for reasons within the Company's control, and subject to Client's timely responses and approvals. Revision requests, late responses, and late approvals from Client extend this period and all other timelines, and any delay they cause does not entitle Client to a refund."
+    },
+    {
+      "type": "p",
+      "html": "Initial website and logo designs are typically delivered within two (2) to three (3) business days after the Company receives the Order and all required information, and timelines for writing, editing, publishing, app, and video animation work are stated in the Order. Rush delivery of first logo samples within twenty-four (24) hours is available for an additional seventy-five dollars ($75). Deliverables are sent by email or to Client's account area, and revision and refund timeframes are measured from that delivery."
+    },
+    {
+      "type": "p",
+      "html": "Client must review the book files, website, or other Deliverables and report any errors or defects to the Company in writing within seven (7) days after the website goes live or the final Deliverables are delivered; Deliverables not reported within that period are considered accepted. The Company will correct confirmed defects in its own work that fall within the original scope at no additional charge, which is Client's only remedy. Changes after acceptance, and problems caused by Client's edits, software or plugin updates, or Third-Party Services, are outside scope unless covered by a maintenance plan. Any support and maintenance period included in a package is treated as a maintenance plan for the length stated in the Order, starting on the date the website goes live. The Company designs websites to work on current versions of major web browsers and common screen sizes, but does not guarantee identical display on every device, browser, or version."
+    },
+    {
+      "type": "p",
+      "html": "Third-party printers and carriers produce and ship all printed copies, including author copies and proof copies. Small variations in color, trim, paper, and binding are a normal part of printing and are not defects. Client must inspect printed copies when they arrive and report any printing error, damage, or defect to the Company in writing, with photographs, within seven (7) days of delivery; copies not reported within that period are considered accepted. If the Company confirms a reported error and the printer caused it, the Company will ask the printer to reprint or replace the affected copies, which is Client's only remedy. Errors in content that Client approved are not printing errors. Risk of loss passes to Client once the order is handed to the carrier. The Company is not responsible for carrier delays or lost shipments but will help Client file a claim with the carrier or printer."
+    },
+    {
+      "type": "h2",
+      "text": "6. Revision Policy",
+      "id": "6-revision-policy"
+    },
+    {
+      "type": "p",
+      "html": "The Order states which revisions are included. If the Order includes unlimited revisions, revisions continue until Client gives final approval, at no additional charge, as long as the approved design and concept remain the same and the changes stay within the original agreed scope (text corrections, image changes, color and font adjustments, minor layout adjustments, and minor illustration tweaks). For each round, Client must send consolidated written feedback within fourteen (14) days of receiving the draft; if Client does not respond within that time, Section 4 applies."
+    },
+    {
+      "type": "p",
+      "html": "The Company decides, in its reasonable discretion exercised in good faith, whether a requested change is a revision within scope or new work outside scope. Changes to the approved design direction, site structure, number of pages, functionality, platform, or brand concept, and changes to a book's genre, structure, point of view, core narrative, chapter count, or character set, are outside scope. Revisions are typically returned within forty-eight (48) hours after the Company receives consolidated written feedback, but this is an estimate only."
+    },
+    {
+      "type": "h2",
+      "text": "7. Ownership and Intellectual Property",
+      "id": "7-ownership-and-intellectual-property"
+    },
+    {
+      "type": "h3",
+      "text": "7.1 Client Owns Client's Book, Brand, and Content",
+      "id": "7-1-client-owns-client-s-book-brand-and-content"
+    },
+    {
+      "type": "p",
+      "html": "Client retains full ownership of Client's manuscript, business name, trademarks, existing logos, all Client Materials, and all copyrights and other intellectual property rights in them at all times. Nothing in this Agreement transfers ownership of Client's book or Client Materials to the Company, and the Company does not claim any share of the book's royalties or revenue."
+    },
+    {
+      "type": "h3",
+      "text": "7.2 Company Work Product Until Payment in Full",
+      "id": "7-2-company-work-product-until-payment-in-full"
+    },
+    {
+      "type": "p",
+      "html": "Content created by the Company in performing the Services, including drafts, edits, written content, designs, covers, illustrations, layouts, mockups, logos, graphics, videos, website and app code, and other work product (the \"Company Work Product\"), remains the property of the Company until the Company receives payment in full of all amounts due under the applicable Order. Until payment in full is received, Client obtains no license, right, or title to use, publish, distribute, reproduce, adapt, register, or share any Company Work Product, in whole or in part, and any such use constitutes copyright infringement in addition to breach of this Agreement."
+    },
+    {
+      "type": "h3",
+      "text": "7.3 Assignment on Payment in Full",
+      "id": "7-3-assignment-on-payment-in-full"
+    },
+    {
+      "type": "p",
+      "html": "Upon receipt of payment in full, the Company assigns to Client all right, title, and interest in and to the Company Work Product included in the final Deliverables, including the copyright therein, so that the finished book, website, logo, and other Deliverables the Company created for Client belong to Client. To the extent any portion of the Deliverables qualifies as a \"work made for hire\" under the U.S. Copyright Act, it shall be treated as such upon payment in full; to the extent it does not so qualify, this Section operates as a present assignment effective upon payment in full. If any payment is subsequently reversed, charged back, or otherwise fails, the assignment under this Section automatically terminates and all rights in the Company Work Product revert to the Company without notice."
+    },
+    {
+      "type": "p",
+      "html": "Third-party components used in a Deliverable, such as website platforms, themes, plugins, frameworks, open-source code, fonts, stock images, and stock music, voiceovers, and footage, are not owned by the Company and are not assigned to Client. Client may use them only under their own license terms, and any license or subscription the Company purchased for Client will be transferred to Client where the license allows. Working files, editable design files, project templates, and research materials are not Deliverables and are not assigned to Client unless expressly listed in the Order."
+    },
+    {
+      "type": "h3",
+      "text": "7.4 Company Tools and Know-How",
+      "id": "7-4-company-tools-and-know-how"
+    },
+    {
+      "type": "p",
+      "html": "Client acquires no rights in the Company's proprietary processes, methodologies, templates, code libraries, style guides, checklists, prompts, software, or other tools used to produce the Deliverables, all of which remain the exclusive property of the Company. Nothing in this Agreement restricts the Company from performing similar services for other clients or from using the general skills, knowledge, and experience gained in performing the Services."
+    },
+    {
+      "type": "h3",
+      "text": "7.5 Handover of Website, Domain, and Hosting",
+      "id": "7-5-handover-of-website-domain-and-hosting"
+    },
+    {
+      "type": "p",
+      "html": "After payment in full, and on Client's written request, within thirty (30) business days unless Client's assigned project manager commits to a different timeline in writing, and subject to registrar and provider timelines, the Company will hand over to Client everything in its possession that makes up the final website, including the website files and database, and will transfer to Client any domain names and hosting or platform accounts the Company registered or set up for Client, by moving them to accounts Client controls. Transfers are subject to the rules and timelines of the domain registrar, hosting provider, or platform, including any transfer locks, and Client is responsible for any transfer or renewal fees they charge. Once a handover is complete, Client is responsible for the website, its hosting, backups, security, and updates, unless Client purchases a maintenance plan."
+    },
+    {
+      "type": "h3",
+      "text": "7.6 Copyright Registration Filing",
+      "id": "7-6-copyright-registration-filing"
+    },
+    {
+      "type": "p",
+      "html": "Where an Order includes copyright registration, the Company will prepare and file the application with the United States Copyright Office on Client's behalf, naming Client as the copyright claimant. The Copyright Office alone decides whether to register a work and sets its own processing times, and the Company does not guarantee registration or any timeline. The Company is not a law firm and does not provide legal advice. Any delay, request for correspondence, or refusal by the Copyright Office is not a breach by the Company and does not entitle Client to a refund."
+    },
+    {
+      "type": "h2",
+      "text": "8. Publishing, Third-Party Services, Hosting, Specific Services, and Results",
+      "id": "8-publishing-third-party-services-hosting-specific-services-and-results"
+    },
+    {
+      "type": "h3",
+      "text": "8.1 No Guarantee of Sales, Rankings, or Results",
+      "id": "8-1-no-guarantee-of-sales-rankings-or-results"
+    },
+    {
+      "type": "p",
+      "html": "The Company makes no representation or warranty regarding book sales, royalties, reviews, awards, retailer or platform acceptance, search engine rankings, website traffic, leads, sales, revenue, conversion rates, advertising performance, social media growth, media coverage, or any other business outcome of the Services. Distribution Partners independently decide pricing, availability, discounting, and whether to list or remove a title, and search engines, advertising platforms, and other third parties set and change their own rules and algorithms at any time. The Company has no control over and no liability for those decisions or changes, or for any penalty, suspension, rejection, or removal they impose. Any figures, testimonials, or case studies referenced by the Company are illustrative only and are not a promise of similar results."
+    },
+    {
+      "type": "h3",
+      "text": "8.2 Publishing Accounts",
+      "id": "8-2-publishing-accounts"
+    },
+    {
+      "type": "p",
+      "html": "The Company's representatives may help Client create, set up, or manage accounts with Distribution Partners, either by guiding Client through the process or by completing the setup on Client's behalf. Every publishing account created for Client belongs to Client and, where the platform permits, is registered in Client's name and with Client's information. Client shall promptly provide all documents, approvals, and tax and identity verification that a Distribution Partner requires. Delays caused by Client's failure to do so are not a breach by the Company and are not grounds for a refund. Client is responsible for the security of its publishing accounts, including passwords and two-step verification, and should change its passwords once setup is complete. The Company is not liable for any activity on Client's accounts after setup is complete."
+    },
+    {
+      "type": "h3",
+      "text": "8.3 Publishing Through a Company Account",
+      "id": "8-3-publishing-through-a-company-account"
+    },
+    {
+      "type": "p",
+      "html": "The Company's standard practice is to publish Client's book through accounts that Client owns and controls, so that royalties are paid by the Distribution Partner directly to Client. If Client is unable or prefers not to open an account, Client may authorize the Company in writing to publish the book through an account held or managed by the Company or one of its publishing partners. The Company will use this option only after receiving Client's written approval, and it is offered solely as a convenience to Client. Under this arrangement, the Company acts only as a facilitator for distributing the book, and Client keeps full ownership of the book and all related rights."
+    },
+    {
+      "type": "p",
+      "html": "Any royalties, earnings, or sales proceeds from Client's book actually received by the Company under this arrangement belong to Client and will be forwarded to Client within a reasonable time after receipt, less any platform, payment processing, or transfer fees and any taxes withheld by the platform or required by law. The Company is not responsible for any amount that a Distribution Partner or publishing partner withholds, delays, or fails to pay, and the Company will not claim any portion of those funds without Client's express written consent."
+    },
+    {
+      "type": "p",
+      "html": "Because an account held or managed by the Company may also be used to publish books for other clients, its availability is controlled by the Distribution Partner, not the Company. If that account is suspended, restricted, or closed, or the Distribution Partner removes a title, withholds funds, or stops providing sales or royalty reports, for any reason, the Company is not liable, to the maximum extent permitted by law, for any resulting loss of sales, royalties, reports, listings, reviews, or rankings, and this is not a breach of this Agreement or grounds for a refund. In that event, the Company will forward any royalties it has actually received under this Section and, on Client's request, provide Client's final files so that Client can republish the book through Client's own account. Client acknowledges that publishing through Client's own account is the Company's recommended option and that Client chooses this arrangement at Client's own risk."
+    },
+    {
+      "type": "h3",
+      "text": "8.4 Third-Party Services and Client Accounts",
+      "id": "8-4-third-party-services-and-client-accounts"
+    },
+    {
+      "type": "p",
+      "html": "The Services depend on Third-Party Services, whose availability, pricing, features, and terms are controlled by their providers, not the Company. The Company is not liable for any outage, downtime, data loss, price increase, discontinued feature, security incident, or account suspension caused by a Third-Party Service, and none of these is a breach of this Agreement or grounds for a refund. Accounts the Company creates for Client belong to Client and, where the provider permits, are registered in Client's name. Client shall promptly provide any verification a provider requires. Client is responsible for the security of its accounts, including passwords and two-step verification, and should change its passwords once the Company's work on an account is finished. The Company is not liable for any activity on Client's accounts after that point. The Company will assist with standard integration of third-party plugins and APIs; any custom or non-standard integration, and any dealings with third-party providers on Client's behalf, require a separate fee agreement, unless they are included in the Order or service agreement provided by Client's sales representative or project manager."
+    },
+    {
+      "type": "h3",
+      "text": "8.5 Hosting and Domains Managed by the Company",
+      "id": "8-5-hosting-and-domains-managed-by-the-company"
+    },
+    {
+      "type": "p",
+      "html": "Where Client purchases hosting from the Company, or the Company registers a domain for Client through an account the Company holds, the Company provides that service through Third-Party Services as a convenience to Client, subject to Section 8.4. The Company does not guarantee any particular uptime. The Company may keep backups as described in the applicable plan, but Client should keep its own copies of its website content. Client must keep its hosting plan and domain renewals paid. If a hosting or domain payment is more than fifteen (15) days overdue, the Company may suspend the hosting service, and the Company is not liable if a website goes offline or a domain expires or is lost because a renewal was not paid, including because a payment method on file was declined or expired."
+    },
+    {
+      "type": "h3",
+      "text": "8.6 Website Security and Updates",
+      "id": "8-6-website-security-and-updates"
+    },
+    {
+      "type": "p",
+      "html": "The Company uses reasonable care to build secure websites, but no website is immune from hacking, malware, spam, or other attacks. Unless Client has an active maintenance plan that includes them, Client is responsible after launch or handover for software, theme, and plugin updates, security monitoring, and backups. The Company is not liable for any breach, defacement, data loss, or downtime caused by third parties, outdated software, Third-Party Services, or changes made by Client or anyone Client gives access to."
+    },
+    {
+      "type": "h3",
+      "text": "8.7 Content Creation and Population",
+      "id": "8-7-content-creation-and-population"
+    },
+    {
+      "type": "p",
+      "html": "The Company does not create or add text or images to Client's website unless content writing or population is expressly included in the Order. When it is included, the Company will write text for Client's website and add it to the site. Stock images are obtained from stock photo websites with Client's approval, and the Company is not liable for any resemblance between images used on Client's website and those used on other websites. For e-commerce websites, Client must provide product details and images, which the Company will add to the website."
+    },
+    {
+      "type": "h3",
+      "text": "8.8 Deployment, CMS, and Email Setup",
+      "id": "8-8-deployment-cms-and-email-setup"
+    },
+    {
+      "type": "p",
+      "html": "The Company deploys websites either on hosting provided by the Company through a third-party provider or on hosting provided by Client. For Client-provided hosting, the Company is not responsible for server or hosting issues. No service level agreement is provided unless Client purchases a maintenance plan that includes one. The Company may provide a user manual, video tutorials, or other guidance on how to use the website's content management system. Live or ongoing training is not included unless the Order states otherwise. For email, the Company provides the settings and information needed to set up email accounts but does not install, troubleshoot, or support email services. Client is responsible for carrying out, installing, and learning to use what the Company provides, and the Company is not responsible for Client's failure to do so."
+    },
+    {
+      "type": "h3",
+      "text": "8.9 App Development",
+      "id": "8-9-app-development"
+    },
+    {
+      "type": "p",
+      "html": "Where an Order includes mobile app development, Apple, Google, and other app stores alone decide whether to approve, publish, or remove an app and set their own review times and policies, and the Company does not guarantee approval, publication, or any timeline. Unless the Order includes developer account fees in the package price, Client is responsible for opening and paying for its own developer accounts, such as the Apple Developer Program and Google Play Console. Where the package includes those fees, the Company will pay them for the period stated in the Order, and renewals after that period are Client's responsibility. Developer account fees are non-refundable in either case. Developer accounts are registered in Client's name, even when the Company pays the fees, so that Client owns its app listings. Unless the Order or package includes ongoing maintenance or later updates, updates needed for new operating system versions, devices, or app store requirements after delivery are outside scope. A rejection or removal by an app store is not a breach by the Company and does not entitle Client to a refund."
+    },
+    {
+      "type": "h3",
+      "text": "8.10 Artificial Intelligence and Machine Learning Features",
+      "id": "8-10-artificial-intelligence-and-machine-learning-features"
+    },
+    {
+      "type": "p",
+      "html": "Where an Order includes artificial intelligence or machine learning features, those features may rely on third-party AI models and services that are subject to their own terms, pricing, and usage limits. AI outputs are generated automatically and may be inaccurate, incomplete, biased, or inappropriate, and the Company does not guarantee the accuracy or suitability of any AI output. Client is responsible for how the AI features are used in its app, for informing its users where the law requires, for having the rights to any data Client provides for training or prompts, and for any decision made using AI outputs."
+    },
+    {
+      "type": "h3",
+      "text": "8.11 Blockchain, NFT, and Digital Asset Projects",
+      "id": "8-11-blockchain-nft-and-digital-asset-projects"
+    },
+    {
+      "type": "p",
+      "html": "Where an Order includes blockchain, smart contract, NFT, token, or cryptocurrency features, Client is solely responsible for the legal and regulatory status of its project, including securities, money transmission, consumer protection, and tax laws, and the Company does not provide legal, financial, or investment advice. Smart contracts and blockchain transactions may be irreversible once deployed. Unless the Order includes it, the Company does not provide an independent security audit, and Client should obtain one before deployment. The Company is not liable for the value of any digital asset, network (gas) fees, lost wallets or keys, exchange or network failures, or losses from hacks or exploits of deployed smart contracts."
+    },
+    {
+      "type": "h3",
+      "text": "8.12 Video Animation",
+      "id": "8-12-video-animation"
+    },
+    {
+      "type": "p",
+      "html": "Where an Order includes video animation, Client's approval of the script fixes the story and wording, and Client's approval of the storyboard fixes the visual design. Changes to an approved script or storyboard are outside scope and are billed under Section 3.6. Stock music, voiceovers, footage, and other third-party elements used in a video remain subject to their own license terms, which may limit how and where the video can be used."
+    },
+    {
+      "type": "h3",
+      "text": "8.13 E-Commerce Stores",
+      "id": "8-13-e-commerce-stores"
+    },
+    {
+      "type": "p",
+      "html": "For e-commerce websites, Client is solely responsible for setting up and maintaining its tax, shipping, payment, and return settings and store policies, for its products and their descriptions and prices, and for complying with the laws that apply to its sales. Payments are processed by third-party payment gateways, and responsibility for payment card security (PCI compliance) rests with the payment gateway and Client. The Company does not provide a PCI-compliant environment and is not liable for any payment, fraud, or data security issue arising from a payment gateway or from Client's store operations."
+    },
+    {
+      "type": "h3",
+      "text": "8.14 Digital Marketing and Advertising",
+      "id": "8-14-digital-marketing-and-advertising"
+    },
+    {
+      "type": "p",
+      "html": "Advertising spend paid to platforms such as Google and Meta is separate from the Company's management fee and is paid by Client, either directly to the platform or in advance to the Company. Where Client provides its own advertising account, that account and its data belong to Client. Where the Company runs ads for Client from an advertising account held by the Company, that account, its settings, and its data belong to the Company; the Company will provide Client with reports on Client's campaign performance and may stop Client's campaigns in that account when the engagement ends. Ad creative the Company makes for Client is subject to Section 7. All ads must comply with the platforms' advertising policies, and a platform may reject, limit, or suspend ads or accounts at its discretion, which is not a breach by the Company. SEO and marketing results may decline after Client cancels or stops the Services, and maintaining them afterward is Client's responsibility."
+    },
+    {
+      "type": "h3",
+      "text": "8.15 LLC Formation Services",
+      "id": "8-15-llc-formation-services"
+    },
+    {
+      "type": "p",
+      "html": "Where an Order includes LLC formation, the Company coordinates the filing through an independent filing or accounting provider, which prepares and submits the documents to the relevant state agency. The Company is not a law firm or accounting firm and does not provide legal, tax, or accounting advice, including advice about which type of business entity or which state is right for Client. The state agency alone decides whether to approve a filing and sets its own processing times, and the Company does not guarantee approval or any timeline. Client is responsible for the accuracy of the information it provides and for ongoing compliance after formation, such as annual reports, registered agent requirements, business licenses, and tax filings. Any delay or rejection by a state agency is not a breach by the Company and does not entitle Client to a refund. State filing fees and registered agent fees are non-refundable under Section 3.3."
+    },
+    {
+      "type": "h3",
+      "text": "8.16 Hosting Acceptable Use",
+      "id": "8-16-hosting-acceptable-use"
+    },
+    {
+      "type": "p",
+      "html": "Websites and email hosted by the Company may be used only for lawful purposes. Client may not use hosting services to publish or distribute illegal, infringing, pirated, adult, hateful, or harassing content, malware, phishing or hacking tools, or unsolicited bulk email (spam), or to use server resources in a way that harms the service or other customers. The Company may suspend or remove any website or content that violates this Section, with or without notice, and without refund. Client is responsible for all content on its website, including content added by its users."
+    },
+    {
+      "type": "h3",
+      "text": "8.17 Copyright Complaints",
+      "id": "8-17-copyright-complaints"
+    },
+    {
+      "type": "p",
+      "html": "If the Company receives a notice that content on a website it hosts infringes someone's copyright, it may remove or disable access to that content as permitted by the Digital Millennium Copyright Act and will try to notify Client so that Client may send a counter-notice. The Company may terminate hosting for any Client who repeatedly infringes others' copyrights. Copyright notices should be sent to <a href=\"mailto:info@digitalwizardgroup.com\">info@digitalwizardgroup.com</a>."
+    },
+    {
+      "type": "h2",
+      "text": "9. Showcasing Client Work",
+      "id": "9-showcasing-client-work"
+    },
+    {
+      "type": "p",
+      "html": "Client gives the Company a non-exclusive, royalty-free license to show the book title, cover, author or pen name, and short excerpts such as back-cover copy, and Client's website, its name and web address, screenshots, and the logos, designs, and videos the Company created, in its portfolio, on its website, and in its marketing materials. Any testimonial or review Client provides will be used only as Client wrote it, and Client's photograph or likeness will be used only with Client's separate written permission. Client may ask the Company in writing to stop future use. Within thirty (30) days of the request, the Company will remove the materials from its websites and from social media accounts it controls and will stop using them in new marketing materials. The Company is not required to recall materials already printed or distributed, or to remove content from third-party sites it does not control."
+    },
+    {
+      "type": "h2",
+      "text": "10. Confidentiality, Ghostwriting Credit, and File Retention",
+      "id": "10-confidentiality-ghostwriting-credit-and-file-retention"
+    },
+    {
+      "type": "p",
+      "html": "Where the Services include ghostwriting, the Company and its personnel give up any claim to authorship credit in the published Deliverable, subject to the Company's rights under Section 9. Each party will use the other's confidential business and personal information only to perform this Agreement and will not disclose it to third parties, except as needed to perform the Services (including to subcontractors, writers, editors, designers, developers, Third-Party Services, Distribution Partners, and business formation providers), as required by law or legal process, or as this Agreement permits. Client's duty to keep the Company's pricing, processes, templates, and personnel confidential continues indefinitely."
+    },
+    {
+      "type": "p",
+      "html": "The Company keeps Client's final files for forty-five (45) days after they are delivered or the website is handed over, and then deletes Client Materials and project files. If Client needs the final files after that period, the Company may recreate them for an additional fee. The Company may keep only (a) records it needs for legal, tax, and accounting purposes, such as Orders, invoices, and payment records; (b) materials it may use under Section 9; (c) files and information needed to provide any hosting, maintenance, or other monthly plan Client keeps with the Company, for as long as that plan continues; and (d) information needed to manage any title the Company publishes on Client's behalf under Section 8.3. Any records the Company keeps remain subject to the confidentiality obligations of this Section."
+    },
+    {
+      "type": "h2",
+      "text": "11. Content Review and Right to Decline",
+      "id": "11-content-review-and-right-to-decline"
+    },
+    {
+      "type": "p",
+      "html": "The Company is not obligated to monitor or review Client Materials or Deliverables for legality, accuracy, or appropriateness, and it takes on no responsibility for Content even when it chooses to review it. The Company may, in its reasonable discretion exercised in good faith and without liability, decline, pause, or withdraw from any engagement that it determines involves unlawful, defamatory, obscene, infringing, plagiarized, hateful, or otherwise objectionable content, a book, website, or app for unlawful products or services, or where Client is abusive or threatening or has provided materially false information. Fees paid before the withdrawal are non-refundable under Section 3.3."
+    },
+    {
+      "type": "h2",
+      "text": "12. Client Representations and Warranties",
+      "id": "12-client-representations-and-warranties"
+    },
+    {
+      "type": "p",
+      "html": "Client represents and warrants that: (a) Client is at least eighteen (18) years of age, or is acting with the consent of a parent or legal guardian as provided in Section 13, and has full legal capacity and authority to enter into this Agreement; (b) all Client Materials and instructions do not and will not infringe any copyright, trademark, right of publicity, or other proprietary right of any third party; (c) Client's book, website, business, products, and services, and the Deliverables to the extent based on Client Materials or Client's direction, comply with applicable law and will not defame, invade the privacy of, or otherwise violate the rights of any person; (d) Client will not direct the Company to produce content promoting unlawful activity, hatred, or discrimination, or content that could reasonably cause physical or financial harm without appropriate disclaimers; and (e) all account, contact, and payment information provided is true, current, and complete. If the Company believes that information Client has provided is not correct, current, or complete, the Company may refuse access to the Services or suspend Client's account."
+    },
+    {
+      "type": "h2",
+      "text": "13. Age Requirements",
+      "id": "13-age-requirements"
+    },
+    {
+      "type": "p",
+      "html": "The Services and the Company's websites are designed for adults. The Company does not knowingly collect personal information from anyone under thirteen (13) years of age. Anyone under eighteen (18) may engage the Services or use the websites only with the involvement and consent of a parent or legal guardian, who takes on full responsibility under this Agreement."
+    },
+    {
+      "type": "h2",
+      "text": "14. Use of Our Website and Electronic Communications",
+      "id": "14-use-of-our-website-and-electronic-communications"
+    },
+    {
+      "type": "p",
+      "html": "The Company grants Client a limited, non-exclusive, non-transferable, revocable license to access its websites, solely as this Agreement allows. Client may not use any website in a way that could damage, disable, overburden, or impair it, or obtain or try to obtain materials or information by means not intentionally made available. All text, graphics, logos, images, software, and compilations on the websites belong to the Company or its suppliers and are protected by copyright and other laws. Visiting a Company website or emailing the Company is electronic communication; Client consents to receive communications electronically and agrees that they meet any legal requirement for communications to be in writing."
+    },
+    {
+      "type": "p",
+      "html": "The Company's Privacy Policy, available on the Company's website, explains how the Company collects, uses, and shares personal information. Privacy questions and requests may be sent to <a href=\"mailto:info@digitalwizardgroup.com\">info@digitalwizardgroup.com</a>."
+    },
+    {
+      "type": "p",
+      "html": "The Company is responsible only for communications sent from email addresses at the @digitalwizardgroup.com domain or from the phone numbers listed on its website, and is not liable for any loss caused by communications from any other email address or phone number."
+    },
+    {
+      "type": "h2",
+      "text": "15. Disclaimer of Warranties",
+      "id": "15-disclaimer-of-warranties"
+    },
+    {
+      "type": "p",
+      "html": "Except as expressly stated in this Agreement, the Services, websites, and all Deliverables are provided \"as is\" and \"as available,\" without warranties of any kind, whether express, implied, or statutory, including without limitation implied warranties of merchantability, fitness for a particular purpose, title, accuracy, and non-infringement. The Company does not warrant that the Services, websites, or Deliverables will be uninterrupted, error-free, or secure. No advice or information, oral or written, obtained from the Company or through the Services creates any warranty not expressly stated herein."
+    },
+    {
+      "type": "h2",
+      "text": "16. Limitation of Liability",
+      "id": "16-limitation-of-liability"
+    },
+    {
+      "type": "p",
+      "html": "<strong>To the maximum extent permitted by law, in no event shall the Company, its officers, directors, employees, contractors, or affiliates be liable for any indirect, incidental, special, consequential, exemplary, or punitive damages, or for any loss of profits, revenue, data, goodwill, business opportunity, or anticipated savings, arising out of or related to this Agreement or the Services, regardless of the theory of liability and even if advised of the possibility of such damages.</strong>"
+    },
+    {
+      "type": "p",
+      "html": "<strong>The Company's total liability for any dispute, claim, or cause of action arising from or relating to this Agreement or the Services, whether in contract, tort, statute, or otherwise, shall be limited to direct, actual damages and shall not exceed the amount actually paid by Client to the Company for the Services giving rise to the claim, which is Client's sole and exclusive remedy. The parties agree this limitation is a fundamental element of the basis of the bargain and that the Company's fees would be substantially higher without it. This Section does not limit liability for fraud, gross negligence, or willful misconduct to the extent the law does not allow it.</strong>"
+    },
+    {
+      "type": "h2",
+      "text": "17. Indemnification",
+      "id": "17-indemnification"
+    },
+    {
+      "type": "p",
+      "html": "Client agrees to indemnify, defend, and hold harmless the Company, its officers, directors, employees, contractors, and affiliates from and against any and all claims, demands, losses, liabilities, damages, costs, and expenses (including reasonable attorneys' fees) arising out of or related to: (a) Client Materials or instructions provided by Client; (b) any breach of Client's representations and warranties; (c) Client's use, publication, distribution, or operation of the Deliverables, Client's website, or Client's business; (d) Client's violation of any law or third-party right; or (e) any dispute between Client and a Distribution Partner, a provider of Third-Party Services, or a government agency, except to the extent a claim results from the Company's own gross negligence or willful misconduct. The Company may control the defense and settlement of any such claim, and Client shall cooperate fully and bear all associated costs."
+    },
+    {
+      "type": "h2",
+      "text": "18. Dispute Resolution; Courts; Individual Claims",
+      "id": "18-dispute-resolution-courts-individual-claims"
+    },
+    {
+      "type": "h3",
+      "text": "18.1 Informal Resolution",
+      "id": "18-1-informal-resolution"
+    },
+    {
+      "type": "p",
+      "html": "Before initiating any formal proceeding, the parties shall attempt in good faith to resolve any dispute by written notice describing the dispute and proposed resolution, which Client must send by email to <a href=\"mailto:info@digitalwizardgroup.com\">info@digitalwizardgroup.com</a> or to Client's assigned project manager, followed by at least thirty (30) days of good-faith negotiation. Compliance with this Section is a condition precedent to filing any lawsuit."
+    },
+    {
+      "type": "h3",
+      "text": "18.2 Courts and Venue",
+      "id": "18-2-courts-and-venue"
+    },
+    {
+      "type": "p",
+      "html": "If a dispute is not resolved informally, it shall be resolved exclusively in the courts located in Gwinnett County, Georgia, to the extent permitted by law."
+    },
+    {
+      "type": "h3",
+      "text": "18.3 Individual Claims Only",
+      "id": "18-3-individual-claims-only"
+    },
+    {
+      "type": "p",
+      "html": "Any lawsuit arising out of or relating to this Agreement or the Services will be brought only on an individual basis and not as a class, collective, consolidated, or representative action."
+    },
+    {
+      "type": "h2",
+      "text": "19. Governing Law and General Provisions",
+      "id": "19-governing-law-and-general-provisions"
+    },
+    {
+      "type": "h3",
+      "text": "19.1 Governing Law and Venue",
+      "id": "19-1-governing-law-and-venue"
+    },
+    {
+      "type": "p",
+      "html": "This Agreement is governed by the laws of the State of Georgia, without regard to its conflict-of-laws principles. Jurisdiction and venue for any dispute are as provided in Section 18."
+    },
+    {
+      "type": "h3",
+      "text": "19.2 Term and Termination",
+      "id": "19-2-term-and-termination"
+    },
+    {
+      "type": "p",
+      "html": "This Agreement begins when Client first submits payment or otherwise engages the Company and continues until the Services under the applicable Order are complete and any monthly plan has ended, unless earlier terminated. The Company may suspend or terminate the Services immediately, without liability, if Client fails to make a required payment, breaches any representation or warranty, initiates a chargeback, or engages in abusive conduct toward Company personnel. Client may terminate an engagement at any time by written notice, but refunds are available only as provided in Sections 3.2 and 3.3, monthly plans end as provided in Section 3.4, and any outstanding balance for work performed through the termination date becomes immediately due. Sections 3, 4, 7, 8, 9, 10, 12, 15, 16, 17, 18, and 19 survive termination."
+    },
+    {
+      "type": "h3",
+      "text": "19.3 Entire Agreement; Modification",
+      "id": "19-3-entire-agreement-modification"
+    },
+    {
+      "type": "p",
+      "html": "This Agreement, together with the applicable Order and any signed service agreement, constitutes the entire agreement between the parties regarding the Services and supersedes all prior or contemporaneous communications, proposals, and understandings, whether electronic, oral, or written. The Company may update this Agreement at any time by posting a revised version on the applicable website, and may notify Client of updates by email or through the website. Client's continued use of the Company's website or Services after an updated version is posted means Client accepts the updated Agreement. Client is responsible for reviewing the current version of this Agreement before placing each Order. Client may not modify this Agreement except by a writing signed by an authorized representative of the Company."
+    },
+    {
+      "type": "h3",
+      "text": "19.4 Assignment",
+      "id": "19-4-assignment"
+    },
+    {
+      "type": "p",
+      "html": "The Company may assign or transfer this Agreement, in whole or in part, including to any affiliate or successor entity, without notice or consent. Client may not assign this Agreement or any rights or obligations hereunder without the Company's prior written consent, and any attempted assignment in violation of this Section is void."
+    },
+    {
+      "type": "h3",
+      "text": "19.5 Independent Contractors",
+      "id": "19-5-independent-contractors"
+    },
+    {
+      "type": "p",
+      "html": "The parties are independent contractors. Nothing in this Agreement creates a partnership, joint venture, agency, employment, or fiduciary relationship."
+    },
+    {
+      "type": "h3",
+      "text": "19.6 Severability and No Waiver",
+      "id": "19-6-severability-and-no-waiver"
+    },
+    {
+      "type": "p",
+      "html": "If any provision is held unenforceable, it shall be modified to the minimum extent necessary to make it enforceable, or severed if it cannot be so modified, and the remainder of this Agreement remains in full force and effect. The Company's failure to enforce any provision is not a waiver of that or any other provision."
+    },
+    {
+      "type": "h3",
+      "text": "19.7 Force Majeure",
+      "id": "19-7-force-majeure"
+    },
+    {
+      "type": "p",
+      "html": "Neither party is liable for delay or failure to perform due to causes beyond its reasonable control, including acts of God, labor disputes, internet, hosting, or utility failures, pandemics, or governmental action; provided that Client's payment obligations are not excused by this Section."
+    },
+    {
+      "type": "h3",
+      "text": "19.8 Notices",
+      "id": "19-8-notices"
+    },
+    {
+      "type": "p",
+      "html": "Notices to the Company must be sent in writing by email to <a href=\"mailto:info@digitalwizardgroup.com\">info@digitalwizardgroup.com</a>. Notices to Client will be sent to the email or mailing address on file and are deemed received when sent."
+    },
+    {
+      "type": "h3",
+      "text": "19.9 Attorneys' Fees",
+      "id": "19-9-attorneys-fees"
+    },
+    {
+      "type": "p",
+      "html": "Each party shall bear its own attorneys' fees, court costs, and other legal expenses in any dispute arising out of or relating to this Agreement or the Services, and, to the extent permitted by law, each party waives any right to recover them from the other, except as stated in Section 3.5."
+    },
+    {
+      "type": "h3",
+      "text": "19.10 No Third-Party Beneficiaries; Interpretation",
+      "id": "19-10-no-third-party-beneficiaries-interpretation"
+    },
+    {
+      "type": "p",
+      "html": "This Agreement is for the sole benefit of Client and the Company and confers no rights on any third party, including providers of Third-Party Services. No rule of construction requiring interpretation against the drafting party shall apply. Headings are for convenience only. It is the express wish of the parties that this Agreement and all related documents be written in English. A printed version of this Agreement and of any notice given electronically is admissible in judicial or administrative proceedings to the same extent as other business records."
+    },
+    {
+      "type": "h2",
+      "text": "20. Contact",
+      "id": "20-contact"
+    },
+    {
+      "type": "p",
+      "html": "Digital Wizard Group Inc."
+    },
+    {
+      "type": "p",
+      "html": "1859 Bethel Trce, Suwanee, GA 30024, United States"
+    },
+    {
+      "type": "p",
+      "html": "Website: www.digitalwizardgroup.com"
+    },
+    {
+      "type": "p",
+      "html": "Email: <a href=\"mailto:info@digitalwizardgroup.com\">info@digitalwizardgroup.com</a> &nbsp;·&nbsp; Telephone: <a href=\"tel:+17868752520\">(786) 875-2520</a>"
+    }
+  ]
+}

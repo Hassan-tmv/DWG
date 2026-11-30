@@ -55,8 +55,15 @@
             dotEl.classList.toggle('w-10', isActive);
             dotEl.classList.toggle('w-4', !isActive);
             dotEl.classList.toggle('bg-wizard-sapphire', isActive);
-            dotEl.classList.toggle('bg-white/30', !isActive);
+            dotEl.classList.toggle('bg-slate-300', !isActive);
         });
+
+        // Controls follow the active slide's service color (orange = publishing).
+        const activeSlide = heroSlides[activeSlideIndex];
+        const heroControls = document.getElementById('hero-controls');
+        if (heroControls && activeSlide) {
+            heroControls.classList.toggle('theme-publish', activeSlide.classList.contains('theme-publish'));
+        }
 
         if (slideLabel && slideTitles[activeSlideIndex]) {
             slideLabel.textContent = slideTitles[activeSlideIndex];
@@ -169,6 +176,19 @@
     // 5. Audit & Consultation Form Handling
     const auditForm = document.getElementById('audit-form');
     const formFeedback = document.getElementById('form-feedback');
+
+    // Form takes the color of the selected track (publishing tracks -> orange).
+    const trackSelect = document.getElementById('track-select');
+    if (auditForm && trackSelect) {
+        const syncTrackTheme = function () {
+            auditForm.classList.toggle('theme-publish', trackSelect.value === 'Book Publishing Consultation');
+        };
+        trackSelect.addEventListener('change', syncTrackTheme);
+        auditForm.addEventListener('reset', function () {
+            setTimeout(syncTrackTheme, 0);
+        });
+        syncTrackTheme();
+    }
 
     if (auditForm && formFeedback) {
         auditForm.addEventListener('submit', function (event) {

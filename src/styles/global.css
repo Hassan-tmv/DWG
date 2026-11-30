@@ -52,6 +52,54 @@
   --shadow-card: 0 12px 30px rgba(2, 18, 50, 0.08);
 }
 
+/*
+ * Service color strategy
+ *   Digital Marketing -> logo blue (default theme above)
+ *   Book / eBook Publishing -> orange #FB8500
+ * Add `theme-publish` to any section, card or element and every
+ * accent / blue utility inside it switches to the orange palette.
+ * Dark shades stay on the logo navy in both themes.
+ */
+.theme-publish {
+  --color-wizard-sapphire: #fb8500;
+  --color-wizard-electric: #ff9416;
+  --color-wizard-sky: #ffa53d;
+  --color-wizard-ice: #fff4e5;
+
+  --color-blue-50: #fff4e5;
+  --color-blue-100: #ffe6c7;
+  --color-blue-200: #ffd09a;
+  --color-blue-300: #ffb766;
+  --color-blue-400: #ffa53d;
+  --color-blue-500: #fd9419;
+  --color-blue-600: #fb8500;
+  --color-blue-700: #cf6d00;
+  --color-blue-800: #a35600;
+  --color-blue-900: #7d4200;
+
+  --shadow-glow: 0 10px 28px rgba(251, 133, 0, 0.28);
+  --wizard-gradient: linear-gradient(95deg, #fb8500 10%, #ff9416 58%, #021232 100%);
+  --wizard-card-hover-border: rgba(251, 133, 0, 0.5);
+}
+
+/* White text on orange is hard to read — use the logo navy instead. */
+.theme-publish .bg-wizard-sapphire.text-white,
+.theme-publish .bg-wizard-electric.text-white,
+.theme-publish.bg-wizard-sapphire.text-white,
+.theme-publish .bg-wizard-sapphire > .fas,
+.theme-publish .bg-wizard-sapphire > i,
+.theme-publish .hover\:bg-wizard-sapphire:hover {
+  color: var(--color-wizard-obsidian);
+}
+
+/* Small orange text on light backgrounds uses a deeper shade for contrast. */
+.theme-publish .bg-white .text-xs.text-wizard-sapphire,
+.theme-publish.bg-white .text-xs.text-wizard-sapphire,
+.theme-publish.bg-wizard-midnight .text-xs.text-wizard-sapphire,
+.theme-publish .bg-wizard-midnight .text-xs.text-wizard-sapphire {
+  color: #c86a00;
+}
+
 body {
   font-family: var(--font-sans);
   background-color: #ffffff;
@@ -64,7 +112,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Logo-blue to logo-navy gradient text */
 .wizard-gradient-text {
-  background: linear-gradient(95deg, #1b4dd3 10%, #2a5fe6 58%, #021232 100%);
+  background: var(--wizard-gradient, linear-gradient(95deg, #1b4dd3 10%, #2a5fe6 58%, #021232 100%));
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -76,7 +124,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .wizard-card:hover {
   transform: translateY(-6px);
-  border-color: rgba(27, 77, 211, 0.45);
+  border-color: var(--wizard-card-hover-border, rgba(27, 77, 211, 0.45));
   box-shadow: 0 18px 36px rgba(2, 18, 50, 0.12);
 }
 

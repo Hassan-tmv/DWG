@@ -1,0 +1,193 @@
+---
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+
+type Block =
+  | { type: 'h2' | 'h3'; text: string; id: string }
+  | { type: 'p'; html: string }
+  | { type: 'list'; items: string[] }
+  | { type: 'table'; head: string[]; rows: string[][] };
+
+interface Props {
+  doc: { title: string; company: string; blocks: Block[] };
+  eyebrow: string;
+  heading: string;
+  otherLink: { href: string; label: string };
+}
+
+const { doc, eyebrow, heading, otherLink } = Astro.props;
+const toc = doc.blocks.filter((b): b is Extract<Block, { type: 'h2' }> => b.type === 'h2');
+---
+
+<Header />
+
+<main class="pt-20 lg:pt-24">
+  <!-- Title band -->
+  <section class="bg-wizard-obsidian text-white">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-10 py-14 lg:py-20">
+      <span class="text-xs font-bold uppercase tracking-[0.2em] text-wizard-sky block mb-3">{eyebrow}</span>
+      <h1 class="text-3xl sm:text-5xl font-heading font-extrabold tracking-tight mb-4">{heading}</h1>
+      <p class="text-slate-300 text-sm sm:text-base">
+        {doc.company} &nbsp;·&nbsp; <a href="/" class="hover:text-white underline-offset-4 hover:underline">www.digitalwizardgroup.com</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-wizard-midnight border-b border-slate-200">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-10 py-12 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-10">
+      <!-- Table of contents -->
+      <aside class="lg:col-span-4 xl:col-span-3">
+        <nav aria-label="On this page" class="lg:sticky lg:top-32 rounded-2xl bg-white border border-slate-200 p-5 shadow-sm">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-slate-600 mb-3">On this page</p>
+          <ol class="space-y-1.5 text-sm max-h-[60vh] overflow-y-auto pr-1">
+            {toc.map((h) => (
+              <li>
+                <a href={`#${h.id}`} class="block py-1 text-slate-700 hover:text-wizard-sapphire transition-colors">{h.text}</a>
+              </li>
+            ))}
+          </ol>
+          <a
+            href={otherLink.href}
+            class="mt-5 pt-4 border-t border-slate-200 flex items-center justify-between text-sm font-semibold text-wizard-sapphire hover:text-wizard-electric"
+          >
+            <span>{otherLink.label}</span>
+            <i class="fas fa-arrow-right text-xs"></i>
+          </a>
+        </nav>
+      </aside>
+
+      <!-- Document -->
+      <article class="legal-doc lg:col-span-8 xl:col-span-9 rounded-3xl bg-white border border-slate-200 shadow-sm p-6 sm:p-10 lg:p-12">
+        {doc.blocks.map((b) => {
+          if (b.type === 'h2') return <h2 id={b.id}>{b.text}</h2>;
+          if (b.type === 'h3') return <h3 id={b.id}>{b.text}</h3>;
+          if (b.type === 'p') return <p set:html={b.html} />;
+          if (b.type === 'list') return <ul>{b.items.map((i) => <li set:html={i} />)}</ul>;
+          return (
+            <div class="legal-table">
+              <table>
+                <thead><tr>{b.head.map((c) => <th set:html={c} />)}</tr></thead>
+                <tbody>{b.rows.map((r) => <tr>{r.map((c, i) => <td data-label={b.head[i]} set:html={c} />)}</tr>)}</tbody>
+              </table>
+            </div>
+          );
+        })}
+      </article>
+    </div>
+  </section>
+</main>
+
+<Footer />
+
+<style>
+  .legal-doc {
+    color: var(--color-slate-700);
+    font-size: 0.975rem;
+    line-height: 1.75;
+  }
+  .legal-doc :global(h2) {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--color-wizard-obsidian);
+    margin: 2.75rem 0 1rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--color-slate-200);
+    scroll-margin-top: 7.5rem;
+  }
+  .legal-doc :global(h2:first-of-type) {
+    margin-top: 2rem;
+  }
+  .legal-doc :global(h3) {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--color-wizard-obsidian);
+    margin: 1.75rem 0 0.6rem;
+    scroll-margin-top: 7.5rem;
+  }
+  .legal-doc :global(p) {
+    margin: 0 0 1rem;
+  }
+  .legal-doc :global(strong) {
+    color: var(--color-wizard-obsidian);
+    font-weight: 700;
+  }
+  .legal-doc :global(a) {
+    color: var(--color-wizard-sapphire);
+    font-weight: 600;
+    text-underline-offset: 3px;
+  }
+  .legal-doc :global(a:hover) {
+    text-decoration: underline;
+  }
+  .legal-doc :global(ul) {
+    margin: 0 0 1.25rem;
+    padding-left: 0;
+    list-style: none;
+  }
+  .legal-doc :global(li) {
+    position: relative;
+    padding-left: 2.25rem;
+    margin-bottom: 0.6rem;
+  }
+  .legal-doc :global(.legal-marker) {
+    position: absolute;
+    left: 0;
+    font-weight: 700;
+    color: var(--color-wizard-sapphire);
+  }
+  .legal-table {
+    overflow-x: auto;
+    margin: 0.5rem 0 1.5rem;
+    border: 1px solid var(--color-slate-200);
+    border-radius: 1rem;
+  }
+  .legal-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+  .legal-table th {
+    background: var(--color-wizard-ice);
+    color: var(--color-wizard-obsidian);
+    font-weight: 700;
+    text-align: left;
+    padding: 0.75rem 1rem;
+  }
+  .legal-table td {
+    padding: 0.75rem 1rem;
+    border-top: 1px solid var(--color-slate-200);
+    vertical-align: top;
+  }
+  .legal-table td:first-child {
+    font-weight: 600;
+    color: var(--color-wizard-obsidian);
+  }
+  @media (max-width: 640px) {
+    .legal-table thead {
+      display: none;
+    }
+    .legal-table tr {
+      display: block;
+      border-top: 1px solid var(--color-slate-200);
+      padding: 0.5rem 0;
+    }
+    .legal-table tr:first-child {
+      border-top: 0;
+    }
+    .legal-table td {
+      display: block;
+      border: 0;
+      padding: 0.35rem 1rem;
+    }
+    .legal-table td::before {
+      content: attr(data-label);
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--color-slate-500);
+    }
+  }
+</style>
